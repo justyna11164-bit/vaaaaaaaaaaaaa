@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Message from the Stars ✨</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <canvas id="canvas"></canvas>
+    
+    <div class="ui-layer">
+        <div id="intro-text" class="fade-in">
+            <h1>The universe is full of chaos...</h1>
+            <p>But sometimes, things just align.</p>
+            <button id="align-btn" class="btn">Align the Stars ✨</button>
+        </div>
+
+        <div id="narrative-layer" class="hidden">
+            <p id="typewriter-text" class="typewriter"></p>
+        </div>
+
+        <div id="question-layer" class="hidden">
+            <h1 class="glow-text">Will you be my Valentine?</h1>
+            <div class="buttons">
+                <button id="yes-btn" class="btn btn-yes">Yes, absolutely! ❤️</button>
+                <button id="no-btn" class="btn btn-no">No</button>
+            </div>
+        </div>
+        
+        <div id="success-msg" class="hidden">
+            <h1>I Knew you would say yes!</h1>
+            <p>I love you!</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
